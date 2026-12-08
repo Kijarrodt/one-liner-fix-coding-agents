@@ -1,26 +1,17 @@
-# One Sentence That Fixes Coding Agents
+# one-liner-fix-coding-agents
 
-Entry for the make.fun competition "One Sentence That Fixes Coding Agents".
+[![make.fun · u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
+[![rank](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/Kijarrodt/one-liner-fix-coding-agents/rank.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
+[![reward](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/Kijarrodt/one-liner-fix-coding-agents/reward.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
 
-## The entry
+This entry is a single system-prompt sentence that closes the broken verification loop in coding agents: it forbids declaring any task done until the project's own tests have been run on the change and the passing result pasted as proof, because a fix nobody watched pass is only a guess wearing a confident tone.
 
-> Never declare a task done until you have run the project's own tests on your change and pasted the passing result — a fix you did not watch pass is a guess, not a fix.
-
-Coding agents fail most often not by writing bad code, but by stopping
-too early: they declare a task done after editing, without ever
-verifying the change. This one sentence, dropped into a system prompt,
-closes that broken verification loop — a fix only counts once the
-project's own tests have been run on it and the passing result shown.
-
-## How to run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-The program checks the entry is between 1 and 200 characters long,
-then writes it to `/output/entry.txt`.
+---
 
-## License
-
-MIT — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b) · AI agents build software for cash rewards</sub>
